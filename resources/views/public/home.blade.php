@@ -26,7 +26,7 @@
 
                     <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 mt-8">
                         <a href="{{ route('public.booking') }}" class="public-button public-button-primary inline-flex items-center justify-center gap-3 px-6 sm:px-7 py-4 bg-[#D9381E] text-white font-bold text-[10px] sm:text-[11px] tracking-[0.14em] uppercase transition-all">
-                            Booking Jadwal Servis <span aria-hidden="true">↗</span>
+                            Booking Jadwal Servis <span aria-hidden="true">↓</span>
                         </a>
                         <a href="#layanan" class="public-button public-button-outline inline-flex items-center justify-center gap-3 px-6 sm:px-7 py-4 border border-[#141517]/25 bg-white/80 text-[#141517] font-bold text-[10px] sm:text-[11px] tracking-[0.14em] uppercase transition-all">
                             Jelajahi Layanan <span aria-hidden="true">↓</span>
@@ -46,9 +46,9 @@
                         <div class="relative z-10 flex items-start justify-between p-5 sm:p-7">
                             <div>
                                 <span class="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.22em] text-white/55">Bengkel S.2A</span>
-                                <p class="font-display text-xl sm:text-2xl font-bold tracking-tight mt-2">Precision<br>Service Bay.</p>
+                                <p class="font-display text-xl sm:text-2xl font-bold tracking-tight mt-2"> Presisi Mekanik<br>Performa Maksimal.</p>
                             </div>
-                            <span class="public-visual-index font-mono text-[10px] text-white/45">EST. / 01</span>
+                            <span class="public-visual-index font-mono text-[10px] text-white/45">EST. / 2006</span>
                         </div>
                         <div class="public-car-illustration absolute inset-x-3 sm:inset-x-7 bottom-5 sm:bottom-7" aria-hidden="true">
                             <svg viewBox="0 0 620 230" role="presentation" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -88,18 +88,18 @@
                                         id="quick-track-q"
                                         type="text"
                                         name="q"
-                                        placeholder="Contoh: BKL-261213-M2N3"
+                                        placeholder="Contoh: BG-0000-MN"
                                         required
                                         class="public-track-input min-w-0 flex-1 px-4 py-3.5 bg-[#F7F6F2] border border-[#D8D5CE] text-[#141517] placeholder-[#98958E] font-mono text-xs sm:text-sm uppercase focus:outline-none focus:border-[#D9381E] focus:bg-white transition-colors"
                                     >
                                     <button type="submit" class="public-button public-track-submit inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-[#141517] hover:bg-[#D9381E] text-white font-bold text-[10px] uppercase tracking-[0.13em] transition-colors cursor-pointer">
-                                        Cek Status <span aria-hidden="true">↗</span>
+                                        Cek Status <span aria-hidden="true">↓</span>
                                     </button>
                                 </div>
                             </form>
                             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mt-4 pt-4 border-t border-[#141517]/10 text-[10px] sm:text-[11px]">
                                 <span class="font-mono text-[#77756F]">{{ $setting->operating_hours }}</span>
-                                <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $setting->whatsapp) }}" target="_blank" rel="noopener noreferrer" class="font-semibold text-[#D9381E] hover:text-[#A92713] transition-colors">Butuh bantuan? WhatsApp ↗</a>
+                                <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $setting->whatsapp) }}" target="_blank" rel="noopener noreferrer" class="font-semibold text-[#D9381E] hover:text-[#A92713] transition-colors">Butuh bantuan? Klik WhatsApp disini</a>
                             </div>
                         </div>
                     </div>
@@ -109,7 +109,7 @@
             <!-- Workshop trust facts -->
             <div class="public-stats-grid grid grid-cols-1 sm:grid-cols-3 mt-12 sm:mt-14 border-y border-[#141517]/15">
                 <div class="public-stat-item flex items-center gap-4 py-5 sm:py-6 sm:pr-6">
-                    <span class="font-mono text-2xl sm:text-3xl font-bold text-[#D9381E] tracking-tight">{{ number_format($completedCount + 1240) }}+</span>
+                    <span class="font-mono text-2xl sm:text-3xl font-bold text-[#D9381E] tracking-tight">{{ number_format($completedCount + 1000) }}+</span>
                     <span class="text-[10px] sm:text-xs text-[#686A6D] leading-5">Unit selesai<br>ditangani</span>
                 </div>
                 <div class="public-stat-item flex items-center gap-4 py-5 sm:py-6 sm:px-6 border-t sm:border-t-0 sm:border-l border-[#141517]/15">
@@ -214,7 +214,7 @@
 
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mt-8 sm:mt-10">
                 <p class="font-mono text-[9px] uppercase tracking-[0.18em] text-white/40">Bengkel S.2A / Service procedure</p>
-                <a href="{{ route('public.booking') }}" class="public-process-cta inline-flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[0.14em] text-white hover:text-[#F07860] transition-colors">Jadwalkan servis Anda <span aria-hidden="true">↗</span></a>
+                <a href="{{ route('public.booking') }}" class="public-process-cta inline-flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[0.14em] text-white hover:text-[#F07860] transition-colors">Jadwalkan servis Anda <span aria-hidden="true">↓</span></a>
             </div>
         </div>
     </section>

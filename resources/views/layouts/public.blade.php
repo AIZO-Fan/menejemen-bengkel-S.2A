@@ -86,7 +86,7 @@
                         </span>
 
                         <span class="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.19em] text-[#77756F] block mt-1.5">
-                            Workshop &amp; Service Bay
+                            Bengkel Mobil Terpercaya di Palembang
                         </span>
                     </span>
 
@@ -133,7 +133,7 @@
                     @endauth
 
                     <a href="{{ route('public.booking') }}" class="public-button public-button-primary px-5 py-3 bg-[#D9381E] text-white font-bold text-[11px] tracking-wide uppercase transition-all">
-                        Booking Servis <span aria-hidden="true" class="ml-1">↗</span>
+                        Booking Servis <span aria-hidden="true" class="ml-1">↓</span>
                     </a>
 
                 </div>
@@ -281,7 +281,7 @@
                     </p>
 
                     <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $setting->whatsapp) }}" target="_blank" rel="noopener noreferrer" class="public-footer-cta inline-flex items-center gap-2 px-4 py-3 bg-white text-[#141517] hover:bg-[#D9381E] hover:text-white text-[11px] font-bold uppercase tracking-wider transition-colors">
-                        Chat WhatsApp <span aria-hidden="true">↗</span>
+                        Chat WhatsApp <span aria-hidden="true">↓</span>
                     </a>
 
                 </div>

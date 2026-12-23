@@ -8,7 +8,7 @@
         <div class="max-w-2xl">
             <span class="font-mono text-xs uppercase tracking-widest text-[#D9381E] block">Work Order // Pelacakan</span>
             <h1 class="font-display text-3xl sm:text-4xl font-bold text-[#141517] tracking-tight mt-2">Cek Status Servis Kendaraan</h1>
-            <p class="text-[#5C6066] text-sm mt-2">Masukkan Kode Booking (contoh: <code class="font-mono text-[#141517] bg-white px-1.5 py-0.5 border border-[#141517]/15">BKL-261213-M2N3</code>) atau Nomor Polisi kendaraan Anda.</p>
+            <p class="text-[#5C6066] text-sm mt-2">Masukkan Kode Booking (contoh: <code class="font-mono text-[#141517] bg-white px-1.5 py-0.5 border border-[#141517]/15">BG-0000-MN</code>) atau Nomor Polisi kendaraan Anda.</p>
 
             <form action="{{ route('public.track') }}" method="GET" class="mt-6 flex flex-col sm:flex-row gap-3">
                 <input type="text" name="q" value="{{ $query }}" placeholder="Kode Booking atau Plat Nomor..." class="flex-1 px-4 py-3 bg-white border-2 border-[#141517] text-[#141517] placeholder-[#8C8F94] font-mono uppercase focus:outline-none text-sm" required>
